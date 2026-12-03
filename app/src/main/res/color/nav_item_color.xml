@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- выбранный -->
+    <item android:color="#A5D6A7" android:state_checked="true"/>
+
+    <!-- обычный -->
+    <item android:color="#9AA0A6"/>
+
+</selector>
